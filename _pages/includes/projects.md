@@ -54,3 +54,14 @@
 <p>[<a href="https://arxiv.org/abs/2509.13720">arXiv</a>] [<a href="https://tianlezeng.github.io/EzReal/">project page</a>] [<a href="https://youtu.be/MTMmhOV20Wk">video</a>]</p>
 </div>
 </div>
+
+<!-- CARLA-Air -->
+<div class="paper-box">
+<div class="paper-box-image"><a href="https://github.com/louiszengCN/CarlaAir"><img src="/images/carla-air.gif" alt="CARLA-Air air-ground cooperation simulation demo" width="100%" loading="lazy" decoding="async"></a></div>
+<div class="paper-box-text">
+<p class="paper-title"><strong>CARLA-Air: Fly Drones Inside a CARLA World—A Unified Infrastructure for Air-Ground Embodied Intelligence</strong></p>
+<p><u>Tianle Zeng</u>, Yanci Wen, Hong Zhang</p>
+<p>Technical Report, 2026</p>
+<p>[<a href="https://arxiv.org/abs/2603.28032">arXiv</a>] [<a href="https://youtu.be/a0fZG2dmT1Q">video</a>] [<a href="https://github.com/louiszengCN/CarlaAir">GitHub</a>]</p>
+</div>
+</div>
