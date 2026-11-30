@@ -62,6 +62,6 @@
 <p class="paper-title"><strong>CARLA-Air: Fly Drones Inside a CARLA World—A Unified Infrastructure for Air-Ground Embodied Intelligence</strong></p>
 <p><u>Tianle Zeng</u>, Yanci Wen, Hong Zhang</p>
 <p>Technical Report, 2026</p>
-<p>[<a href="https://arxiv.org/abs/2603.28032">arXiv</a>] [<a href="https://youtu.be/a0fZG2dmT1Q">video</a>] [<a href="https://github.com/louiszengCN/CarlaAir">GitHub</a>]</p>
+<p>[<a href="https://arxiv.org/abs/2603.28032">arXiv</a>] [<a href="https://youtu.be/a0fZG2dmT1Q">video</a>] [<a href="https://github.com/louiszengCN/CarlaAir">GitHub</a>] <a href="https://github.com/louiszengCN/CarlaAir/stargazers" class="github-stars"><img src="https://img.shields.io/github/stars/louiszengCN/CarlaAir?style=social" alt="CARLA-Air GitHub stars" loading="lazy" height="20"></a></p>
 </div>
 </div>
