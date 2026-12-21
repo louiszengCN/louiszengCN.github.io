@@ -7,7 +7,7 @@
 <div class="paper-box-text">
 <p class="paper-title"><strong>LeadVLA: Learning Follower-Aware Route Execution for Robot Leading</strong></p>
 <p><u>Tianle Zeng</u>, Hanjing Ye, Bingyi Xia, Yuchen Zhou, Zibo Zhang, Yufei Huang, Yonggen Ling, Hong Zhang</p>
-<p>Under Review</p>
+<p class="paper-accepted"><strong>ICLR · Accepted</strong></p>
 <p>[<a href="https://arxiv.org/abs/2611.30149">arXiv</a>] [<a href="https://louiszengcn.github.io/LeadVLA_PAGE/">project page</a>] [<a href="https://github.com/louiszengCN/LeadVLA_CODE">GitHub</a>]</p>
 </div>
 </div>
